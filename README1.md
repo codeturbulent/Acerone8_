@@ -387,7 +387,7 @@ You are completely done! You can now turn on Wi-Fi and reboot your tablet safely
 
 Because the tablet supports **Project Treble** and **Dynamic Partitions**, you can flash pure LineageOS GSIs without compiling from source:
 
-1. Download an **ARM64 A/B GSI** (e.g. [AndyCGYan's LineageOS GSI](https://github.com/AndyCGYan/lineage_build_unified/releases) - look for `arm64_bgN` with GApps or `arm64_bvN` vanilla).
+1. Download an **ARM64 A/B GSI** (e.g. - [Android 16 GSI binaries](https://developer.android.com/about/versions/16/gsi-release-notes-qpr) look for `ARM64` Vanilla or `ARM64+GMS` with GApps).
 2. Extract the file to get `system.img`.
 3. Reboot to **Fastbootd** (Userspace Fastboot):
    ```bash
